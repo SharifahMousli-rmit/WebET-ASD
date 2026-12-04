@@ -1,4 +1,4 @@
-# WebGaze-ASD: Code
+# WebET-ASD: Code
 
 Code for the WebGaze-ASD dataset: a webcam eye-tracking dataset of 132 children with autism spectrum disorder (ASD) and typically developing (TD) children watching short social videos at home.
 
