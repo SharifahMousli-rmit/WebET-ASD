@@ -37,7 +37,7 @@ pip install numpy pandas scipy scikit-learn statsmodels matplotlib pillow
 
 ## Data
 
-Download the WebGaze-ASD dataset from the RMIT University research data repository ([DOI to be added]) and pass its main folder (the one that contains `survey_data.csv` and `derived/`) as `--dataset_root`.
+Download the WebGaze-ASD dataset from the RMIT University research data repository (https://doi.org/10.25439/rmt.34741506) and pass its main folder (the one that contains `survey_data.csv` and `derived/`) as `--dataset_root`.
 
 ## Usage
 
@@ -84,11 +84,9 @@ python case_studies.py --dataset_root path/to/WebGaze-ASD --cv_root cv_results \
 If you use this code or the dataset, please cite:
 
 ```
-[Authors] (2026). WebGaze-ASD: A webcam eye-tracking dataset of children with autism
-spectrum disorder and typically developing children watching social videos.
-Behavior Research Methods. DOI: [to be added]
+Mousli, Sharifah Hussein A; Taheri, Sona; He, Estrid; Laycock, Robin (2026). WebET-ASD: Webcam Eye-Tracking Dataset of Autistic and Typically Developing Children Watching Dynamic Social Scenes. RMIT University. Dataset. https://doi.org/10.25439/rmt.34741506.v1
 ```
 
 ## License
 
-[License to be added, e.g. MIT for the code.] The dataset itself is released under CC BY-NC 4.0.
+© Sharifah Mousli, Sona Taheri, Estrid He and Robin Laycock 2026, The dataset itself is released under CC BY-NC 4.0.
